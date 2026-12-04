@@ -18,7 +18,3 @@ __pycache__/
 # ==== 临时文件 ====
 *.part
 *.log
-
-# ==== 用户本地代码：main.py 含硬编码 API Key，清理前禁止上传！====
-main.py
-build_abstract_data.py
