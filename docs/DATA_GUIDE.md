@@ -55,3 +55,33 @@ $py = 'D:\conda_envs\midi\python.exe'
 ```
 
 依赖：`python\requirements_midi.txt`
+
+## 5. 数据出处与引用
+
+本仓库训练数据与 Pattern 库的血缘关系：
+
+```
+Lakh MIDI Dataset（MIDI 文件本体，CC-BY 4.0）
+  → MidiCaps（为其配 LLM 生成的文本描述与特征标签）
+    → midicaps_joined.csv / training_data / pattern_lib
+```
+
+引用本文档涉及的数据时，请引用以下两篇：
+
+```bibtex
+@inproceedings{melechovsky2024midicaps,
+  title     = {MidiCaps: A Large-Scale MIDI Dataset with Text Captions},
+  author    = {Melechovsk{\'y}, Jan and Roy, Abhinaba and Herremans, Dorien},
+  booktitle = {Proceedings of the 25th International Society for Music Information Retrieval Conference (ISMIR)},
+  pages     = {858--865},
+  year      = {2024},
+  url       = {https://arxiv.org/abs/2406.02255}
+}
+
+@phdthesis{raffel2016learning,
+  title  = {Learning-Based Methods for Comparing Sequences, with Applications to Audio-to-MIDI Alignment and Matching},
+  author = {Raffel, Colin},
+  school = {Columbia University},
+  year   = {2016}
+}
+```
