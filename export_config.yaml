@@ -1,0 +1,10 @@
+# （可选）GGUF 导出配置，用于部署到 Ollama
+# 需要先: pip install "llamafactory[gguf]"（Windows 需 VS Build Tools，本机已装）
+# 用法: llamafactory-cli export D:\python\music\python\export_config.yaml
+model_name_or_path: D:\python\music\python\models\Qwen2.5-1.5B-Instruct
+adapter_name_or_path: D:\python\music\python\training_output\qwen2.5-1.5b-music
+template: qwen
+finetuning_type: lora
+export_dir: D:\python\music\python\training_output\gguf
+export_size: 2
+export_legacy_format: false

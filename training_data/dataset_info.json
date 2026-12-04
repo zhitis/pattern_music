@@ -1,0 +1,12 @@
+{
+  "music_nl2features": {
+    "file_name": "train.jsonl",
+    "formatting": "alpaca",
+    "columns": {"prompt": "instruction", "query": "input", "response": "output"}
+  },
+  "music_nl2features_dev": {
+    "file_name": "dev.jsonl",
+    "formatting": "alpaca",
+    "columns": {"prompt": "instruction", "query": "input", "response": "output"}
+  }
+}

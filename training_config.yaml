@@ -1,0 +1,40 @@
+# StoryBeat NL->音乐语言 微调配置（LLaMA-Factory SFT，bf16 LoRA）
+# 用法: llamafactory-cli train D:\python\music\python\training_config.yaml
+
+model_name_or_path: D:\python\music\python\models\Qwen2.5-1.5B-Instruct
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_target: all
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+
+dataset: music_nl2features
+eval_dataset: music_nl2features_dev
+dataset_dir: D:\python\music\python\training_data
+template: qwen
+cutoff_len: 1024
+overwrite_cache: true
+preprocessing_num_workers: 4
+
+do_eval: true
+eval_strategy: steps
+eval_steps: 400
+val_size: 0
+per_device_train_batch_size: 4
+per_device_eval_batch_size: 4
+gradient_accumulation_steps: 8
+lr_scheduler_type: cosine
+warmup_steps: 30
+learning_rate: 3.0e-5
+num_train_epochs: 2.0
+max_grad_norm: 1.0
+optim: adamw_torch
+logging_steps: 20
+save_steps: 400
+save_total_limit: 2
+bf16: true
+report_to: none
+output_dir: D:\python\music\python\training_output\qwen2.5-1.5b-music
+run_name: qwen2.5-1.5b-music-nl2features

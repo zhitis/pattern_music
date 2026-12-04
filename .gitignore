@@ -1,0 +1,24 @@
+# ==== 大数据与模型（体积大，可用脚本复现，见 docs/） ====
+data/
+models/
+training_output/
+clean/
+
+# ==== 大表（可由 scripts 重新生成） ====
+midicaps_joined.csv
+manifest_lmd.csv
+manifest_midicaps.csv
+
+# ==== IDE 与本地环境 ====
+.idea/
+.venv/
+__pycache__/
+*.pyc
+
+# ==== 临时文件 ====
+*.part
+*.log
+
+# ==== 用户本地代码：main.py 含硬编码 API Key，清理前禁止上传！====
+main.py
+build_abstract_data.py

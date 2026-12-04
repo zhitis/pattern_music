@@ -1,0 +1,8 @@
+# LLaMA-Factory OpenAI 兼容 API 服务（训练完成后启动）
+# 用法: llamafactory-cli api D:\python\music\python\api_config.yaml
+# 地址: http://127.0.0.1:8000/v1/chat/completions
+model_name_or_path: D:\python\music\python\models\Qwen2.5-1.5B-Instruct
+adapter_name_or_path: D:\python\music\python\training_output\qwen2.5-1.5b-music
+template: qwen
+finetuning_type: lora
+infer_backend: huggingface
